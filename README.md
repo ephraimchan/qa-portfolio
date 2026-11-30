@@ -1,2 +1,2 @@
-# qa-portfolio
+# Qa-Portfolio
 Software QA portfolio
